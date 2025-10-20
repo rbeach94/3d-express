@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3Dexpress | On-Demand Industrial 3D Printing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="#" class="logo">3Dexpress</a>
+            <nav class="primary-nav" aria-label="Primary navigation">
+                <a href="#services">Services</a>
+                <a href="#industries">Industries</a>
+                <a href="#workflow">Workflow</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#resources">Resources</a>
+                <a href="#contact" class="btn btn-outline">Contact</a>
+            </nav>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+                <span class="sr-only">Toggle navigation</span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="top">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Flexible, production-grade 3D printing for UK innovators</h1>
+                    <p>3Dexpress delivers rapid, high-quality additive manufacturing across FDM, SLA, SLS and metal processes. Upload your CAD files, receive instant pricing, and collaborate with Derbyshire-based engineers who understand your timelines.</p>
+                    <div class="hero-actions">
+                        <a href="#quote" class="btn btn-primary">Get an instant quote</a>
+                        <a href="#contact" class="btn btn-secondary">Talk to an engineer</a>
+                    </div>
+                    <div class="trust-bar">
+                        <span>Serving aerospace · automotive · manufacturing · consumer · architecture · education</span>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <img src="https://via.placeholder.com/540x420?text=3D+Printer+Workshop" alt="3D printers in the workshop">
+                </div>
+            </div>
+        </section>
+
+        <section class="quote" id="quote">
+            <div class="container quote-content">
+                <div class="quote-intro">
+                    <h2>Upload CAD files for instant pricing</h2>
+                    <p>Our quoting engine gives real-time pricing for standard builds. Advanced projects trigger a rapid manual review, ensuring manufacturability and cost transparency.</p>
+                </div>
+                <form class="quote-form" aria-label="Quote request form">
+                    <div class="form-group">
+                        <label for="file">Upload files</label>
+                        <input type="file" id="file" name="file" multiple>
+                        <small>Supported formats: STL, STEP, IGES, OBJ (max 200&nbsp;MB)</small>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="material">Material</label>
+                            <select id="material" name="material">
+                                <option value="">Select a material</option>
+                                <option>Engineering-grade ABS</option>
+                                <option>Nylon 12 (SLS)</option>
+                                <option>Resin (SLA Tough)</option>
+                                <option>Stainless Steel 316L</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="process">Process</label>
+                            <select id="process" name="process">
+                                <option value="">Select a process</option>
+                                <option>FDM</option>
+                                <option>SLA</option>
+                                <option>SLS</option>
+                                <option>Metal</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="quantity">Quantity</label>
+                            <input type="number" id="quantity" name="quantity" min="1" value="1">
+                        </div>
+                        <div class="form-group">
+                            <label for="timeline">Lead time</label>
+                            <select id="timeline" name="timeline">
+                                <option>Standard (5-7 days)</option>
+                                <option>Expedited (2-3 days)</option>
+                                <option>Critical (next day)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Calculate estimate</button>
+                    <p class="quote-note">Estimates update in seconds for most jobs. Complex builds are reviewed by an engineer within 2 hours.</p>
+                </form>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="container">
+                <h2>Capabilities that scale with your product cycle</h2>
+                <div class="card-grid">
+                    <article class="card">
+                        <img src="https://via.placeholder.com/360x240?text=FDM+Printing" alt="FDM 3D printing">
+                        <div class="card-body">
+                            <h3>FDM Prototyping &amp; Production</h3>
+                            <p>Large-format FDM printers deliver durable prototypes and jigs with engineering-grade thermoplastics and carbon fibre filled materials.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img src="https://via.placeholder.com/360x240?text=SLA+Resin" alt="SLA resin printing">
+                        <div class="card-body">
+                            <h3>SLA Resin for Precision</h3>
+                            <p>High-resolution SLA builds for visual models, medical devices and end-use parts requiring smooth surfaces and fine features.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img src="https://via.placeholder.com/360x240?text=SLS+Nylon" alt="SLS nylon printing">
+                        <div class="card-body">
+                            <h3>SLS Nylon Production</h3>
+                            <p>Batch-production nylon parts with isotropic strength, ideal for tooling, housings and functional prototypes.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img src="https://via.placeholder.com/360x240?text=Metal+Printing" alt="Metal 3D printing">
+                        <div class="card-body">
+                            <h3>Metal Additive Manufacturing</h3>
+                            <p>Stainless steel and aluminium parts fabricated in-house with full post-processing and inspection reports.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="value-prop" id="pricing">
+            <div class="container value-grid">
+                <div class="value-card">
+                    <h3>Transparent pricing</h3>
+                    <p>Instant calculations based on material usage, machine time and finishing. No hidden fees—just clear breakdowns for procurement teams.</p>
+                </div>
+                <div class="value-card">
+                    <h3>Flexible fleet</h3>
+                    <p>Industrial and desktop printers in one Derbyshire workshop let us scale from single parts to production runs without outsourcing delays.</p>
+                </div>
+                <div class="value-card">
+                    <h3>Engineer-to-engineer support</h3>
+                    <p>Discuss tolerances, DFM recommendations and finishing options with additive specialists who understand your design intent.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="workflow" id="workflow">
+            <div class="container">
+                <h2>From upload to delivery in four simple steps</h2>
+                <ol class="workflow-steps">
+                    <li>
+                        <span class="step-number">1</span>
+                        <h3>Upload CAD files</h3>
+                        <p>Securely upload STL, STEP, IGES or OBJ files to our quoting portal and select material and quantity.</p>
+                    </li>
+                    <li>
+                        <span class="step-number">2</span>
+                        <h3>Instant price or engineer review</h3>
+                        <p>Receive instant pricing for standard builds. Complex jobs are routed to our engineers for a rapid DFM review.</p>
+                    </li>
+                    <li>
+                        <span class="step-number">3</span>
+                        <h3>Production &amp; finishing</h3>
+                        <p>We 3D print, inspect and finish your parts in-house. Options include bead blasting, dyeing and CNC finishing.</p>
+                    </li>
+                    <li>
+                        <span class="step-number">4</span>
+                        <h3>Delivery &amp; support</h3>
+                        <p>Receive parts within your chosen lead time. We provide traceability documents and aftercare support for every order.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="industries" id="industries">
+            <div class="container">
+                <h2>Trusted by teams across UK industries</h2>
+                <div class="industries-grid">
+                    <article>
+                        <h3>Aerospace &amp; Defence</h3>
+                        <p>Low-volume tooling, lightweight flight hardware and certification-ready documentation.</p>
+                    </article>
+                    <article>
+                        <h3>Automotive &amp; Motorsport</h3>
+                        <p>Rapid jigs, fixtures and composite moulds that keep development cycles moving.</p>
+                    </article>
+                    <article>
+                        <h3>Manufacturing &amp; Robotics</h3>
+                        <p>Factory automation components, grippers and custom housings built for uptime.</p>
+                    </article>
+                    <article>
+                        <h3>Consumer Products</h3>
+                        <p>Show-ready prototypes and bridge production with premium finishing options.</p>
+                    </article>
+                    <article>
+                        <h3>Architecture &amp; Built Environment</h3>
+                        <p>Detailed scale models and façade elements to wow stakeholders.</p>
+                    </article>
+                    <article>
+                        <h3>Education &amp; Research</h3>
+                        <p>Flexible support for labs, universities and innovation hubs across the UK.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="resources" id="resources">
+            <div class="container resources-grid">
+                <div class="resource-intro">
+                    <h2>Resources to help you design for additive success</h2>
+                    <p>We invest in content-driven marketing to educate teams on additive manufacturing best practices. Browse our latest guides and webinars.</p>
+                    <a href="#" class="btn btn-secondary">View resource centre</a>
+                </div>
+                <div class="resource-cards">
+                    <article class="resource-card">
+                        <img src="https://via.placeholder.com/420x260?text=Design+Guide" alt="Design guide">
+                        <div>
+                            <h3>Designing functional parts for SLS</h3>
+                            <p>Learn key tolerances, wall thicknesses and finishing options for nylon powder builds.</p>
+                        </div>
+                    </article>
+                    <article class="resource-card">
+                        <img src="https://via.placeholder.com/420x260?text=Webinar" alt="Webinar">
+                        <div>
+                            <h3>Webinar: Accelerating product validation</h3>
+                            <p>Hear from our engineers on combining FDM and SLA for fast, high-fidelity prototypes.</p>
+                        </div>
+                    </article>
+                    <article class="resource-card">
+                        <img src="https://via.placeholder.com/420x260?text=Case+Study" alt="Case study">
+                        <div>
+                            <h3>Case study: Automotive tooling</h3>
+                            <p>Discover how a Midlands OEM shortened lead times with 3Dexpress.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container cta-content">
+                <div>
+                    <h2>Ready to print what&apos;s next?</h2>
+                    <p>Partner with Derbyshire-based additive experts who align with your production goals.</p>
+                </div>
+                <a href="#quote" class="btn btn-primary">Start a project</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="container footer-grid">
+            <div>
+                <a href="#top" class="logo">3Dexpress</a>
+                <p>On-demand additive manufacturing for ambitious UK teams. Transparent pricing, flexible production and engineer-led support.</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:hello@3dexpress.co.uk">hello@3dexpress.co.uk</a></li>
+                    <li><a href="tel:+441332123456">+44 (0)1332 123 456</a></li>
+                    <li>Derbyshire, United Kingdom</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Follow</h3>
+                <ul class="social-links">
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">Twitter</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Newsletter</h3>
+                <form class="newsletter-form">
+                    <label for="email" class="sr-only">Email address</label>
+                    <input type="email" id="email" placeholder="Work email">
+                    <button type="submit" class="btn btn-secondary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <p class="footer-note">&copy; <span id="year"></span> 3Dexpress. All rights reserved.</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
